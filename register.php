@@ -8,21 +8,20 @@ if (isset($_POST['register'])) {
     $confirm_password = $_POST['confirm_password'];
 
     if ($password !== $confirm_password) {
-        $error = "❌ Passwords do not match!";
+        $error = "passwords do not match!";
     } else {
-        // 🔹 Don't hash password — store directly
-        $check_query = "SELECT * FROM admin_users WHERE email = '$email'";
+        $check_query = "select * from admin_users where email='$email'";
         $check_result = mysqli_query($conn, $check_query);
 
         if (mysqli_num_rows($check_result) > 0) {
-            $error = "⚠️ Email already registered!";
+            $error = "email already registered!";
         } else {
-            $sql = "INSERT INTO admin_users (username, email, password) VALUES ('$username', '$email', '$password')";
+            $sql = "insert into admin_users (username, email, password) values ('$username', '$email', '$password')";
             if (mysqli_query($conn, $sql)) {
-                echo "<script>alert('✅ Registration Successful! Please Login.'); window.location='index.php';</script>";
+                echo "<script>alert('registration successful! please login.'); window.location='index.php';</script>";
                 exit;
             } else {
-                $error = "❌ Registration Failed: " . mysqli_error($conn);
+                $error = "registration failed: " . mysqli_error($conn);
             }
         }
     }

@@ -1,4 +1,3 @@
-
 <aside class="left-sidebar" data-sidebarbg="skin5">
    <div class="scroll-sidebar">
       <nav class="sidebar-nav">
@@ -23,24 +22,23 @@
                <ul aria-expanded="false" class="collapse  first-level">
                   <li class="sidebar-item"><a href="add-product.php" class="sidebar-link"><i class="mdi mdi-view-dashboard"></i><span class="hide-menu">Add Product  </span></a></li>
                   <li class="sidebar-item"><a href="view-products.php" class="sidebar-link"><i class="mdi mdi-multiplication-box"></i><span class="hide-menu">view Product </span></a></li>
-                  
                </ul>
             </li>
             <li class="sidebar-item">
-   <a href="user-view.php" class="sidebar-link">
-      <i class="mdi mdi-account-multiple"></i><span class="hide-menu"> View Users </span>
-   </a>
-</li>
- <li class="sidebar-item">
-   <a href="view-messages.php" class="sidebar-link">
-      <i class="mdi mdi-account-multiple"></i><span class="hide-menu">User Message</span>
-   </a>
-</li>
- <li class="sidebar-item">
-   <a href="view-orders.php" class="sidebar-link">
-      <i class="mdi mdi-account-multiple"></i><span class="hide-menu">Manage Orders </span>
-   </a>
-</li>
+               <a href="user-view.php" class="sidebar-link">
+               <i class="mdi mdi-account-multiple"></i><span class="hide-menu"> View Users </span>
+               </a>
+            </li>
+            <li class="sidebar-item">
+               <a href="view-messages.php" class="sidebar-link">
+               <i class="mdi mdi-account-multiple"></i><span class="hide-menu">User Message</span>
+               </a>
+            </li>
+            <li class="sidebar-item">
+               <a href="view-orders.php" class="sidebar-link">
+               <i class="mdi mdi-account-multiple"></i><span class="hide-menu">Manage Orders </span>
+               </a>
+            </li>
          </ul>
       </nav>
    </div>

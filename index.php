@@ -6,23 +6,21 @@ if (isset($_POST['login'])) {
     $email = trim($_POST['email']);
     $password = trim($_POST['password']);
 
-    // ✅ Fetch user by email
-    $sql = "SELECT * FROM admin_users WHERE email='$email'";
+    $sql = "select * from admin_users where email='$email'";
     $result = mysqli_query($conn, $sql);
 
     if ($result && mysqli_num_rows($result) > 0) {
         $user = mysqli_fetch_assoc($result);
 
-        // ⚠️ Simple password check (no hashing)
         if ($password === $user['password']) {
             $_SESSION['admin_user'] = $user['username'];
             header("Location: dashboard.php");
             exit;
         } else {
-            $error = "❌ Invalid Password!";
+            $error = "Invalid Password!";
         }
     } else {
-        $error = "❌ Email not found!";
+        $error = "Email not found!";
     }
 }
 ?>
@@ -65,10 +63,6 @@ if (isset($_POST['login'])) {
       font-weight: 600;
       margin-bottom: 5px;
     }
-    .card-header p {
-      font-size: 14px;
-      opacity: 0.9;
-    }
     .card-body {
       padding: 25px;
     }
@@ -76,11 +70,6 @@ if (isset($_POST['login'])) {
       border-radius: 10px;
       padding: 10px 15px;
       border: 1px solid #ddd;
-      transition: border-color 0.2s;
-    }
-    .form-control:focus {
-      border-color: #007bff;
-      box-shadow: 0 0 0 0.1rem rgba(0,123,255,0.25);
     }
     .btn-primary {
       width: 100%;
@@ -88,14 +77,6 @@ if (isset($_POST['login'])) {
       background: linear-gradient(135deg, #007bff, #00c6ff);
       border: none;
       font-weight: 600;
-      transition: background 0.3s;
-    }
-    .btn-primary:hover {
-      background: linear-gradient(135deg, #0069d9, #0090e0);
-    }
-    .text-link {
-      text-decoration: none;
-      font-weight: 500;
     }
   </style>
 </head>
@@ -103,8 +84,7 @@ if (isset($_POST['login'])) {
 
 <div class="login-card">
   <div class="card-header">
-    <h3>🔐 Admin Login</h3>
-   
+    <h3>Admin Login</h3>
   </div>
   <div class="card-body">
     <?php if (isset($error)) echo "<div class='alert alert-danger text-center'>$error</div>"; ?>

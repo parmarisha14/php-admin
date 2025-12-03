@@ -78,7 +78,7 @@ $confirmed_orders = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS t
       color: rgba(255, 255, 255, 0.9);
     }
 
-    /* Gradient backgrounds */
+    
     .bg-users { background: linear-gradient(135deg, #36d1dc, #5b86e5); }
     .bg-products { background: linear-gradient(135deg, #43e97b, #38f9d7); }
     .bg-orders { background: linear-gradient(135deg, #ff9a9e, #fad0c4); }

@@ -1,18 +1,17 @@
 <?php
 include 'db-conn.php';
 
-// ✅ Fetch all products with category & subcategory names
 $sql = "
-    SELECT p.*, 
-           c.cate_name AS category_name, 
-           s.subcategory_name AS subcategory_name
-    FROM product p
-    LEFT JOIN ec_categories c ON p.cate_id = c.cate_id
-    LEFT JOIN ec_subcategories s ON p.subcate_id = s.subcate_id
+    select p.*, 
+           c.cate_name as category_name, 
+           s.subcategory_name as subcategory_name
+    from product p
+    left join ec_categories c on p.cate_id = c.cate_id
+    left join ec_subcategories s on p.subcate_id = s.subcate_id
 ";
+
 $result = mysqli_query($conn, $sql);
 ?>
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -80,7 +79,7 @@ $result = mysqli_query($conn, $sql);
                                     <td>
                                         <?php 
                                         if (!empty($row['pro_image']) && file_exists("public/uploads/" . $row['pro_image'])) { ?>
-                                            <img src="public/uploads/<?= $row['pro_image']; ?>" width="70" height="70" style="object-fit:cover;" alt="Product Image">
+                                            <img src="public/uploads/<?= $row['pro_image']; ?>" width="70" height="70" style="object-fit:cover;">
                                         <?php } else { 
                                             echo "No Image"; 
                                         } ?>
