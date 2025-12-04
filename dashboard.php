@@ -40,52 +40,66 @@ $confirmed_orders = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS t
     <link href="public/dist/css/style.min.css" rel="stylesheet">
     <style>
     body {
-      background: #f5f7fb;
-      font-family: 'Poppins', sans-serif;
-    }
+  background: #f5f7fb;
+  font-family: 'Poppins', sans-serif;
+}
 
-    .dashboard-container {
-      padding: 50px 0;
-    }
+.dashboard-container {
+  padding: 50px 0;
+}
 
-    .card {
-      border: none;
-      border-radius: 20px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-      color: #fff;
-      text-align: center;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
+.card {
+  background: #ffffff;
+  border: none;
+  border-radius: 20px;
+  padding: 30px 10px;
+  text-align: center;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease-in-out;
+}
 
-    .card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
-    }
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.15);
+}
 
-    .card i {
-      font-size: 35px;
-      margin-bottom: 10px;
-    }
+.card i {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
 
-    .card h5 {
-      font-size: 36px;
-      font-weight: 700;
-    }
+.card h5 {
+  font-size: 36px;
+  font-weight: 700;
+}
 
-    .card small {
-      font-size: 16px;
-      font-weight: 500;
-      color: rgba(255, 255, 255, 0.9);
-    }
+.card small {
+  font-size: 16px;
+  font-weight: 500;
+}
 
-    
-    .bg-users { background: linear-gradient(135deg, #36d1dc, #5b86e5); }
-    .bg-products { background: linear-gradient(135deg, #43e97b, #38f9d7); }
-    .bg-orders { background: linear-gradient(135deg, #ff9a9e, #fad0c4); }
-    .bg-pending { background: linear-gradient(135deg, #f7971e, #ffd200); }
-    .bg-current { background: linear-gradient(135deg, #56ccf2, #2f80ed); }
-    .bg-confirmed { background: linear-gradient(135deg, #00b09b, #96c93d); }
-  </style>
+.bg-users {
+  color: #0077b6;
+}
+
+.bg-products {
+  color: #2a9d8f;
+}
+
+.bg-orders {
+  color: #e76f51;
+}
+
+.bg-pending {
+  color: #9b2226;
+}
+
+.bg-confirmed {
+  color: #264653;
+}
+
+
+    </style>
     
 </head>
 
